@@ -1,0 +1,42 @@
+/* ცის ფონი */
+.sky {
+  width: 100%;
+  height: 500px;
+  background: linear-gradient(#87CEEB, #ffffff);
+  position: relative;
+  overflow: hidden;
+}
+
+/* PNG ბუშტების საერთო სტილი */
+.balloon {
+  width: 120px;
+  position: absolute;
+  bottom: -165px;
+  animation: fly 7s linear infinite;
+}
+.b1 {
+  left: 30%;
+  animation-delay: 0s;
+}
+.b2 {
+  left: 60%;
+  animation-delay: 2s;
+}
+@keyframes fly {
+  0% {
+    bottom: -150px;
+    transform: translateX(0);
+  }
+  40% {
+    bottom: 40%;
+    transform: translateX(-20px);
+  }
+  70% {
+    bottom: 80%;
+    transform: translateX(10px);
+  }
+  100% {
+    bottom: 110%;
+    transform: translateX(-10px);
+  }
+}
